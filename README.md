@@ -6,6 +6,9 @@ The database contains 11,747 curated NosZ protein sequences, including 5,332 cla
 
 This repository provides a ready-to-use GraftM package for identifying and classifying *nosZ* sequences from metagenomic reads, assembled contigs, metagenome-assembled genomes (MAGs), and predicted protein sequences.
 
+## Workflow
+<img width="1354" height="968" alt="image" src="https://github.com/user-attachments/assets/120348e2-df20-4df4-ad93-e1802d096f32" />
+
 ## Database contents
 
 The repository contains:
