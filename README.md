@@ -1,6 +1,6 @@
-# *nosZ* Clade Reference Database
+# NosZ Clade Reference Database
 
-A comprehensive reference database for the detection and phylogenetic classification of nitrous oxide reductase (*nosZ*) sequences belonging to clades I, II, and III. 
+A comprehensive reference database for the detection and phylogenetic classification of nitrous oxide reductase (NosZ) sequences belonging to clades I, II, and III. 
 
 The database contains 11,747 curated NosZ protein sequences, including 5,332 clade I sequences, 6,319 clade II sequences, and 96 clade III sequences.
 
@@ -13,7 +13,7 @@ This repository provides a ready-to-use GraftM package for identifying and class
 
 The repository contains:
 
-* Comprehensive *nosZ* reference protein sequences 
+* Comprehensive NosZ reference protein sequences 
 * Multiple-sequence alignment
 * Reference phylogenetic tree
 * Sequence clade annotations
