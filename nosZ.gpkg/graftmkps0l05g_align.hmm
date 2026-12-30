@@ -1,5 +1,5 @@
 HMMER3/f [3.2.1 | June 2018]
-NAME  nosZ_trim
+NAME  nosZ_trim_unified
 LENG  511
 ALPH  amino
 RF    no
@@ -7,7 +7,7 @@ MM    no
 CONS  yes
 CS    no
 MAP   yes
-DATE  Wed Jun 24 02:35:44 2026
+DATE  Wed Dec 30 01:16:24 2026
 NSEQ  11747
 EFFN  1.414355
 CKSUM 4130689583

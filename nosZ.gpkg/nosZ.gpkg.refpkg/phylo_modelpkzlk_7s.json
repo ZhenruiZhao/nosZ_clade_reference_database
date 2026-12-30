@@ -541,5 +541,5 @@
             13
         ]
     },
-    "program": "FastTree Version 2.2.0 Double precision, OpenMP (256 threads)"
+    "program": "FastTree Version 2.2.0 Double precision, OpenMP (20 threads)"
 }
